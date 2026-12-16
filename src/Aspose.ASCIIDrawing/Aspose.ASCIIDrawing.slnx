@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Aspose.ASCIIDrawing.BlackBoxTests/Aspose.ASCIIDrawing.BlackBoxTests.csproj" Id="099b150a-dd21-4013-bef6-e5983dc9648c" />
+  <Project Path="Aspose.ASCIIDrawing/Aspose.ASCIIDrawing.csproj" />
+  <Project Path="Examples/Examples.csproj" Id="0d57d61e-0c7d-496b-9d8e-a041fe72ab47" />
+</Solution>
